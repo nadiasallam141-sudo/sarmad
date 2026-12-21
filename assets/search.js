@@ -128,6 +128,11 @@
         .filter(function (it) { return it && !seen[it.u]; });
       out = out.concat(extra).slice(0, 6);
     }
+    if (!out.length && ids === null) {
+      list.innerHTML = '<li class="sr-empty">جارٍ البحث في نص الصفحات…</li>';
+      list.hidden = false;
+      return;
+    }
     if (!out.length) {
       list.innerHTML = '<li class="sr-empty">لا نتائج بعد. جرّب كلمة أقصر.</li>';
       list.hidden = false;
