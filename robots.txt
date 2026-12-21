@@ -1,7 +1,4 @@
-# sarmad-v2.surge.sh
 User-agent: *
 Allow: /
-Disallow: /nisa.html
-Disallow: /monarchy.html
 
-Sitemap: https://sarmad-v2.surge.sh/sitemap.xml
+Sitemap: https://nadiasallam141-sudo.github.io/sarmad/sitemap.xml
