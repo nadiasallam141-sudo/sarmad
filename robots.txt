@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /nisa.html
+Disallow: /monarchy.html
+
+Sitemap: https://nadiasallam141-sudo.github.io/sarmad/sitemap.xml

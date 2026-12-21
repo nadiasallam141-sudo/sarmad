@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اختبار خط المصحف — سَرْمَد</title>
+<style>
+@font-face{font-family:'UthmanicHafs';src:url('assets/fonts/quran/kfgqpc-hafs.otf');font-display:swap;}
+@font-face{font-family:'AmiriQuran';src:url('assets/fonts/quran/amiri-quran.woff2');font-display:swap;}
+@font-face{font-family:'Scheherazade';src:url('assets/fonts/quran/scheherazade-new.woff2');font-display:swap;}
+@font-face{font-family:'NotoNaskh';src:url('assets/fonts/quran/noto-naskh.woff2');font-display:swap;}
+@font-face{font-family:'AmiriCur';src:url('assets/fonts/Amiri-400-arabic.woff2');font-display:swap;}
+*{box-sizing:border-box}
+body{margin:0;background:#f6efe0;color:#12211b;font-family:'Cairo',system-ui,Tahoma,sans-serif;line-height:1.8}
+.wrap{max-width:900px;margin:0 auto;padding:34px 20px 60px}
+h1{font-size:clamp(24px,4vw,32px);margin:0 0 8px}
+.lede{font-size:15px;color:#4a5a50;margin:0 0 8px}
+.hint{font-size:13px;color:#6b7a70;margin:0 0 28px}
+.fblock{background:#fdfaf2;border:1px solid rgba(168 121 47/.25);border-radius:10px;padding:20px 22px;margin-bottom:20px}
+.fhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid rgba(168 121 47/.2);padding-bottom:8px;margin-bottom:14px}
+.fname{font-size:16px;font-weight:700;color:#0b3326}
+.flat{font-size:12px;color:#8f6626;letter-spacing:.02em}
+.ayah{margin:0 0 14px;font-size:30px;line-height:2.5;text-align:justify;text-align-last:center}
+.ayah2{font-size:26px;line-height:2.45;color:#2f4238;margin-bottom:0}
+.num{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 7px;border:1px solid #c9a25e;border-radius:999px;font-family:'Cairo',sans-serif;font-size:13px;color:#8f6626;vertical-align:middle;line-height:1}
+@media (max-width:700px){
+ .wrap{padding:22px 14px 40px}
+ .fblock{padding:14px 14px}
+ .ayah{font-size:25px;line-height:2.45}
+ .ayah2{font-size:22px;line-height:2.4}
+}
+</style></head>
+<body><div class="wrap">
+<h1>اختبار خط المصحف</h1>
+<p class="lede">النص واحد بالحرف في كل السطور: الرسم العثماني كما هو. الذي يتغير هو الخط لكن.</p>
+<p class="hint">آية ١٢:٤ (قصيرة) وتحتها الآية ١٢:٢٣ (أطول) في كل خط، بمقاس أكبر من الموقع.</p>
+
+<section class="fblock">
+  <div class="fhead"><span class="fname">خط مجمع الملك فهد (المصحف)</span><span class="flat">Uthmanic Hafs</span></div>
+  <p class="ayah" style="font-family:'UthmanicHafs',serif">إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَـٰٓأَبَتِ إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَٱلشَّمْسَ وَٱلْقَمَرَ رَأَيْتُهُمْ لِى سَـٰجِدِينَ <span class="num">٤</span></p>
+  <p class="ayah ayah2" style="font-family:'UthmanicHafs',serif">وَرَٰوَدَتْهُ ٱلَّتِى هُوَ فِى بَيْتِهَا عَن نَّفْسِهِۦ وَغَلَّقَتِ ٱلْأَبْوَٰبَ وَقَالَتْ هَيْتَ لَكَ ۚ قَالَ مَعَاذَ ٱللَّهِ ۖ إِنَّهُۥ رَبِّىٓ أَحْسَنَ مَثْوَاىَ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ <span class="num">٢٣</span></p>
+</section>
+
+<section class="fblock">
+  <div class="fhead"><span class="fname">أميري قرآن</span><span class="flat">Amiri Quran</span></div>
+  <p class="ayah" style="font-family:'AmiriQuran',serif">إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَـٰٓأَبَتِ إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَٱلشَّمْسَ وَٱلْقَمَرَ رَأَيْتُهُمْ لِى سَـٰجِدِينَ <span class="num">٤</span></p>
+  <p class="ayah ayah2" style="font-family:'AmiriQuran',serif">وَرَٰوَدَتْهُ ٱلَّتِى هُوَ فِى بَيْتِهَا عَن نَّفْسِهِۦ وَغَلَّقَتِ ٱلْأَبْوَٰبَ وَقَالَتْ هَيْتَ لَكَ ۚ قَالَ مَعَاذَ ٱللَّهِ ۖ إِنَّهُۥ رَبِّىٓ أَحْسَنَ مَثْوَاىَ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ <span class="num">٢٣</span></p>
+</section>
+
+<section class="fblock">
+  <div class="fhead"><span class="fname">شهرزاد الجديد</span><span class="flat">Scheherazade New</span></div>
+  <p class="ayah" style="font-family:'Scheherazade',serif">إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَـٰٓأَبَتِ إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَٱلشَّمْسَ وَٱلْقَمَرَ رَأَيْتُهُمْ لِى سَـٰجِدِينَ <span class="num">٤</span></p>
+  <p class="ayah ayah2" style="font-family:'Scheherazade',serif">وَرَٰوَدَتْهُ ٱلَّتِى هُوَ فِى بَيْتِهَا عَن نَّفْسِهِۦ وَغَلَّقَتِ ٱلْأَبْوَٰبَ وَقَالَتْ هَيْتَ لَكَ ۚ قَالَ مَعَاذَ ٱللَّهِ ۖ إِنَّهُۥ رَبِّىٓ أَحْسَنَ مَثْوَاىَ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ <span class="num">٢٣</span></p>
+</section>
+
+<section class="fblock">
+  <div class="fhead"><span class="fname">نوتو نسخ</span><span class="flat">Noto Naskh Arabic</span></div>
+  <p class="ayah" style="font-family:'NotoNaskh',serif">إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَـٰٓأَبَتِ إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَٱلشَّمْسَ وَٱلْقَمَرَ رَأَيْتُهُمْ لِى سَـٰجِدِينَ <span class="num">٤</span></p>
+  <p class="ayah ayah2" style="font-family:'NotoNaskh',serif">وَرَٰوَدَتْهُ ٱلَّتِى هُوَ فِى بَيْتِهَا عَن نَّفْسِهِۦ وَغَلَّقَتِ ٱلْأَبْوَٰبَ وَقَالَتْ هَيْتَ لَكَ ۚ قَالَ مَعَاذَ ٱللَّهِ ۖ إِنَّهُۥ رَبِّىٓ أَحْسَنَ مَثْوَاىَ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ <span class="num">٢٣</span></p>
+</section>
+
+<section class="fblock">
+  <div class="fhead"><span class="fname">أميري — المستخدم حاليًا</span><span class="flat">Amiri (الحالي)</span></div>
+  <p class="ayah" style="font-family:'AmiriCur',serif">إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَـٰٓأَبَتِ إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَٱلشَّمْسَ وَٱلْقَمَرَ رَأَيْتُهُمْ لِى سَـٰجِدِينَ <span class="num">٤</span></p>
+  <p class="ayah ayah2" style="font-family:'AmiriCur',serif">وَرَٰوَدَتْهُ ٱلَّتِى هُوَ فِى بَيْتِهَا عَن نَّفْسِهِۦ وَغَلَّقَتِ ٱلْأَبْوَٰبَ وَقَالَتْ هَيْتَ لَكَ ۚ قَالَ مَعَاذَ ٱللَّهِ ۖ إِنَّهُۥ رَبِّىٓ أَحْسَنَ مَثْوَاىَ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ <span class="num">٢٣</span></p>
+</section>
+</div></body></html>
