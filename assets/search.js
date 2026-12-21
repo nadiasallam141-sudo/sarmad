@@ -18,7 +18,8 @@
   var FULL = null, loading = false, V = null, P = null;
 
   function ready() {
-    if (V || !FULL) return false;
+    if (V) return true;
+    if (!FULL) return false;
     V = FULL.b.split(' ');
     P = FULL.p.split('\n');
     return true;
