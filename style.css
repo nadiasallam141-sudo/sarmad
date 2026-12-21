@@ -1481,3 +1481,5 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .sr-geo-soon{opacity:.9}
 @media(max-width:900px){.sr-geo-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.sr-geo-grid{grid-template-columns:1fr}.sr-rect-thumb{width:44px;height:34px}.sr-rect-item{padding:5px 8px;font-size:.9rem}}
+
+.sr-rect-thumb img{width:100%;height:100%;object-fit:cover;border-radius:7px;display:block}
