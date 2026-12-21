@@ -36,15 +36,30 @@
   function loadFull() {
     if (FULL || loading) return;
     loading = true;
-    var s = document.createElement('script');
-    s.src = 'assets/search-full.js';
-    s.onload = function () {
-      FULL = window.SARMAD_FULL || null;
+    function done() {
       loading = false;
       ready();
       refresh();
-    };
-    document.head.appendChild(s);
+    }
+    function viaTag() {
+      var s = document.createElement('script');
+      s.src = 'assets/search-full.js';
+      s.onload = function () { FULL = window.SARMAD_FULL || null; done(); };
+      s.onerror = function () { loading = false; };
+      document.head.appendChild(s);
+    }
+    try {
+      fetch('assets/search-full.js')
+        .then(function (r) { return r.text(); })
+        .then(function (t) {
+          try { (0, eval)(t); } catch (e) {}
+          FULL = window.SARMAD_FULL || null;
+          if (FULL) { done(); } else { viaTag(); }
+        })
+        .catch(viaTag);
+    } catch (e) {
+      viaTag();
+    }
   }
 
   function pagesFor(tok) {
