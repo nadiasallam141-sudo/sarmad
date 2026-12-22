@@ -1490,3 +1490,14 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .sr-ref a { padding: 3px 2px; display: inline-block; }
   .sr-prose p, .sr-events li { line-height: 2.15; }
 }
+
+/* حماية المحتوى — منع النسخ والطباعة + علامة مائية واحدة على القُطر */
+body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+input, textarea, select, [contenteditable], [contenteditable="true"], [contenteditable=""] {
+  -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text;
+}
+#sr-wm { position: fixed; z-index: 1; pointer-events: none; user-select: none; overflow: hidden; mix-blend-mode: difference; }
+#sr-wm > span { position: absolute; left: 50%; top: 50%; white-space: nowrap;
+  font-family: 'Cairo', 'Tajawal', sans-serif; font-style: italic; font-weight: 700;
+  color: rgba(255, 255, 255, .145); line-height: 1; }
+@media print { body { display: none !important; } }
