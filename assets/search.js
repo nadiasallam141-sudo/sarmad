@@ -114,7 +114,6 @@
       else if (toks.length > 1) {
         var got = toks.filter(function (w) { return nk.indexOf(w) !== -1; }).length;
         if (got === toks.length) { rank = 4; }
-        else if (got === toks.length - 1) { rank = 6; }
       }
       if (rank === 99) { return; }
       hits.push({ item: item, i: i, rank: rank, len: nt.length });
@@ -126,8 +125,7 @@
     var res = bodyIds(nq);
     if (res) {
       var pick = Object.keys(res.all).length ? res.all : (Object.keys(res.rare).length ? res.rare : res.part);
-      var extra = Object.keys(pick).map(Number)
-        .sort(function (a, b) { return (pick[b] - pick[a]) || (a - b); })
+      var extra = Object.keys(pick).map(Number).sort(function (a, b) { return a - b; })
         .map(function (id) { return INDEX[id]; })
         .filter(function (it) { return it && !seen[it.u]; });
       out = out.concat(extra).slice(0, 6);
