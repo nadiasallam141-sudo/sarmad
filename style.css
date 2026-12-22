@@ -1501,3 +1501,9 @@ input, textarea, select, [contenteditable], [contenteditable="true"], [contented
   font-family: 'Cairo', 'Tajawal', sans-serif; font-style: italic; font-weight: 700;
   color: rgba(255, 255, 255, .07); line-height: 1; }
 @media print { body { display: none !important; } }
+
+#sr-wm > span { color: rgba(255, 255, 255, .07); }
+#sr-wm-hero { position: absolute; top: 0; left: 0; z-index: 1; pointer-events: none; user-select: none; overflow: hidden; mix-blend-mode: difference; }
+#sr-wm-hero > span { position: absolute; left: 50%; top: 50%; white-space: nowrap;
+  font-family: 'Cairo', 'Tajawal', sans-serif; font-style: italic; font-weight: 700;
+  color: rgba(255, 255, 255, .10); line-height: 1; }
