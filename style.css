@@ -1483,3 +1483,10 @@ html, body { max-width: 100%; overflow-x: hidden; }
 @media(max-width:600px){.sr-geo-grid{grid-template-columns:1fr}.sr-rect-thumb{width:44px;height:34px}.sr-rect-item{padding:5px 8px;font-size:.9rem}}
 
 .sr-rect-thumb img{width:100%;height:100%;object-fit:cover;border-radius:7px;display:block}
+
+/* mobile: footnote markers readable and tappable */
+@media (max-width: 560px) {
+  .sr-ref, .sr-date .sr-ref { font-size: 14px; }
+  .sr-ref a { padding: 3px 2px; display: inline-block; }
+  .sr-prose p, .sr-events li { line-height: 2.15; }
+}
