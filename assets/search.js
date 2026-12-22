@@ -86,9 +86,13 @@
       set = pagesFor(toks[t]);
       for (k in set) { score[k] = (score[k] || 0) + 1; }
     }
-    var need = toks.length, all = {}, part = {};
+    var need = toks.length, all = {}, part = {}, rare = null;
     for (k in score) { if (score[k] === need) all[k] = score[k]; else part[k] = score[k]; }
-    return { all: all, part: part, need: need };
+    for (t = 0; t < toks.length; t++) {
+      set = pagesFor(toks[t]);
+      if (!rare || Object.keys(set).length < Object.keys(rare).length) { rare = set; }
+    }
+    return { all: all, part: part, rare: rare || {}, need: need };
   }
 
   function render(list, q) {
@@ -121,7 +125,7 @@
     out.forEach(function (it) { seen[it.u] = 1; });
     var res = bodyIds(nq);
     if (res) {
-      var pick = Object.keys(res.all).length ? res.all : res.part;
+      var pick = Object.keys(res.all).length ? res.all : (Object.keys(res.rare).length ? res.rare : res.part);
       var extra = Object.keys(pick).map(Number)
         .sort(function (a, b) { return (pick[b] - pick[a]) || (a - b); })
         .map(function (id) { return INDEX[id]; })
